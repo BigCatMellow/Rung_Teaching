@@ -452,6 +452,14 @@ Detailed explanation: **[Diagnosing Mistakes](https://github.com/BigCatMellow/Ru
 
 ---
 
+# Clear communication during teaching
+
+Rung uses the [Clear Communication Methods guide](wiki/Clear-Communication-Methods.md) to improve the delivery of instruction without changing its Assistance Ladder or mastery requirements. The canonical communication rules are in [AGENTS.md](AGENTS.md#communication-during-teaching), with practical examples in [Teaching Loop](wiki/Teaching-Loop.md#communication-in-the-loop).
+
+Use consistent plain language, state necessary scenario conditions, ask one neutral reasoning question, and give only the useful amount of explanation. If the teacher's question is ambiguous, repair it before evaluating the learner. Correct answers deserve accurate feedback, not invented objections. Verify learning through the learner's own explanation and independent application, not repetition of the teacher's answer.
+
+---
+
 # Feedback
 
 Keep correction direct, specific, and tied to a criterion.

@@ -8,6 +8,7 @@
 - [Getting Started](Getting-Started)
 - [Learning Arcs](Learning-Arcs)
 - [Teaching Loop](Teaching-Loop)
+- [Clear Communication Methods](Clear-Communication-Methods)
 - [Assistance Ladder](Assistance-Ladder)
 - [Diagnosing Mistakes](Diagnosing-Mistakes)
 - [Mastery and Transfer](Mastery-and-Transfer)

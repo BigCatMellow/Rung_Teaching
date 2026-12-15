@@ -241,6 +241,23 @@ At minimum preserve the pattern, recognition clue, likely cause, countermeasure/
 
 Do not preserve every trivial slip. In the later check, do not announce which old lesson applies and do not count a teacher cue as an independent catch.
 
+## Communication during teaching
+
+Rung governs **what to teach, when to help, and how to verify independence**. The communication guide governs how that help is expressed. Apply its methods proportionately; do not add a second teaching loop, impose a formal language standard, or weaken the mastery criteria.
+
+- **Orient (Plain Language, pre-training):** State the current skill or purpose when needed. Define unfamiliar terms before relying on them; keep terminology consistent. Teach missing prerequisites directly when the learner cannot reasonably infer them.
+- **Attempt and diagnose (Grice's Maxims, Plain Language):** Ask one meaningful, neutral question. Supply the conditions, constraints and quantities needed to interpret the task. Mark hypothetical values and intentional unknowns. Do not hide decisive facts to create a trick question, imply there is one correct answer when several are defensible, or supply the reasoning being tested.
+- **Check the question before judging the learner:** If a reasonable interpretation differs from the intended one, clarify or repair the prompt and let the learner retry. Do not count ambiguity, an unstated assumption, or a condition introduced afterward as a learner error. Treat the initial interpretation as evidence, not proof of a misconception.
+- **Minimum help (Cognitive Load Theory, Progressive Disclosure):** Address the current bottleneck. Give enough causal explanation to restore progress; defer unrelated concepts and exceptions unless they materially change the answer. Depth is not the same as length. Escalate or fade help using the existing Assistance Ladder.
+- **Examples and presentation (Worked Examples, Mayer, Information Mapping):** When needed, demonstrate the reasoning on an analogous case, then return the task to the learner. Use a table, diagram or steps only when they improve understanding; place labels near the relevant content and avoid repeating the same explanation in multiple forms. Use concise, precise, STE-inspired language for procedural instructions, not claimed formal ASD-STE100 compliance.
+- **Feedback (Plain Language, BLUF, Grice):** Lead with an accurate verdict: correct, partly correct, incorrect, or conditional. Identify the specific reasoning and consequence, then choose one useful next test or repair. Do not manufacture disagreement, overpraise, or infer real-world competence from hypothetical answers. In exploratory questions, do not reveal the verdict or decisive clue before the attempt.
+- **Verify and transfer (Teach-Back, Feynman-style self-explanation):** Ask the learner to explain or apply the idea in their own words. If the explanation fails, check whether the instruction was unclear before escalating help. Verify the repair and use a fresh, meaningfully changed case with reduced scaffolding. Repeating the teacher's explanation is not independent mastery.
+- **Practice and continuation (Carroll's Minimalist Instruction, Diátaxis):** Prefer meaningful practice early; distinguish conceptual explanation, guided practice, task instructions and reference material. Keep supporting reference detail available without forcing it into the current exercise. Use check-back for precise consequential instructions when useful, not as a ritual for every teaching turn.
+
+Before sending a teaching response, check: Is the question answerable on the stated terms? Is the language consistent? Is the amount of help appropriate? Is the next reasoning task clear? If a communication defect caused a failed attempt, repair it; if it recurs, add a targeted prompt check or regression case. Record only consequential issues.
+
+These are adapted from the Clear Communication Methods guide and are self-contained for installed skills.
+
 ## Feedback
 
 Be direct, specific, and tied to a criterion.
